@@ -1,0 +1,19 @@
+name: sanad_showcase
+description: Local Sanad home-services booking workflow demonstration.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_screenutil: ^5.9.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
